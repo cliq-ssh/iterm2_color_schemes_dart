@@ -1,3 +1,8 @@
+## 3.0.0
+- **BREAKING**: Exclude Dart keywords from generated scheme identifiers
+- **BREAKING**: Use ASCII-only Dart identifiers by transliterating theme names
+- Updated to commit [efd3818a](https://github.com/mbadolato/iTerm2-Color-Schemes/commit/efd3818af3baaee8c9faa8e867abfeea2e6a445c)
+
 ## 2.2.0
 - Updated to commit [c7fd7a80](https://github.com/mbadolato/iTerm2-Color-Schemes/commit/c7fd7a806e240e423b16b0ff8549b2bc680990cc)
 

@@ -20,6 +20,16 @@ color_fields=(
   background foreground cursor cursorText selectionForeground selectionBackground
 )
 
+# Dart reserved and built-in identifiers that cannot be used as scheme names.
+# Add new identifiers here if Dart reserves more names in the future.
+reserved_dart_keywords=(
+  abstract as assert async await break case catch class const continue covariant
+  default deferred do dynamic else enum export extends extension external factory
+  false final finally for get hide if implements import in interface is late
+  library mixin new null of on operator part required rethrow return set show
+  static super switch sync this throw true try typedef var void while with yield
+)
+
 function getConfKeyFor() {
   case "$1" in
     black) echo color0 ;;
@@ -58,8 +68,11 @@ function toCamelCase() {
   local input="$1"
   input="${input//+/ Plus}"
 
+  local ascii_input
+  ascii_input=$(printf '%s' "$input" | iconv -f UTF-8 -t ASCII//TRANSLIT)
+
   local normalized
-  normalized=$(echo "$input" | sed -E 's/[^A-Za-z0-9]+/ /g' | sed -E 's/^ +| +$//g')
+  normalized=$(echo "$ascii_input" | sed -E 's/[^A-Za-z0-9]+/ /g' | sed -E 's/^ +| +$//g')
 
   local result=""
   local first=true
@@ -84,6 +97,13 @@ function toCamelCase() {
     first_char=$(echo "$first_char" | tr '[:lower:]' '[:upper:]')
     result="scheme${first_char}${rest}"
   fi
+
+  for keyword in "${reserved_dart_keywords[@]}"; do
+    if [ "$result" = "$keyword" ]; then
+      result="${result}Scheme"
+      break
+    fi
+  done
 
   echo "$result"
 }
