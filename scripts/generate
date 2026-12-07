@@ -69,7 +69,7 @@ function toCamelCase() {
   input="${input//+/ Plus}"
 
   local ascii_input
-  ascii_input=$(printf '%s' "$input" | iconv -f UTF-8 -t ASCII//TRANSLIT)
+  ascii_input=$(printf '%s' "$input" | uconv -x 'Any-Latin; Latin-ASCII')
 
   local normalized
   normalized=$(echo "$ascii_input" | sed -E 's/[^A-Za-z0-9]+/ /g' | sed -E 's/^ +| +$//g')
