@@ -1,3 +1,6 @@
+## 3.2.0
+- improved sorting
+
 ## 3.1.0
 - Updated to commit [efd3818a](https://github.com/mbadolato/iTerm2-Color-Schemes/commit/efd3818af3baaee8c9faa8e867abfeea2e6a445c)
 
