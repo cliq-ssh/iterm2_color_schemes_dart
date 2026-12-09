@@ -8,7 +8,7 @@ Add this to your package's `pubspec.yaml` file:
 
 ```yaml
 dependencies:
-  iterm2_color_schemes_dart: ^2.0.1
+  iterm2_color_schemes_dart: ^3.0.0
 ```
 
 Then run:
