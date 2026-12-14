@@ -1,3 +1,6 @@
+## 3.5.0
+- Updated to commit [5783badb](https://github.com/mbadolato/iTerm2-Color-Schemes/commit/5783badbcf8c662f26d30673d27831003d1db51f)
+
 ## 3.4.0
 - Updated to commit [a96d03b7](https://github.com/mbadolato/iTerm2-Color-Schemes/commit/a96d03b7a8c8af1c40339c8a5d6e9642ed607830)
 - sort by dart identifier
