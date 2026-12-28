@@ -1,3 +1,6 @@
+## 3.7.0
+- Updated to commit [76947939](https://github.com/mbadolato/iTerm2-Color-Schemes/commit/76947939522a9f595f907b032e9afc0f9ccdd3d1)
+
 ## 3.6.0
 - Updated to commit [a27d89fa](https://github.com/mbadolato/iTerm2-Color-Schemes/commit/a27d89facce71bded980ccaf862329449095c7dd)
 

@@ -16131,236 +16131,236 @@ class ITerm2ColorSchemes {
     selectionBackground: 0xFFefe7d5,
   );
 
-  /// ## Knurl Cobalt Dark
+  /// ## Knurl Brass Dark
   ///
-  /// <img src="https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/screenshots/knurl-cobalt-dark.png" width="400" />
-  static const ITerm2ColorScheme knurlCobaltDark = ITerm2ColorScheme(
-    name: 'Knurl Cobalt Dark',
-    black: 0xFF525256,
+  /// <img src="https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/screenshots/knurl-brass-dark.png" width="400" />
+  static const ITerm2ColorScheme knurlBrassDark = ITerm2ColorScheme(
+    name: 'Knurl Brass Dark',
+    black: 0xFF5b5b5b,
     red: 0xFFff5c59,
     green: 0xFF64bd65,
     yellow: 0xFFcca539,
     blue: 0xFF6eacff,
-    purple: 0xFFf583c7,
+    purple: 0xFFd5a901,
     cyan: 0xFF37b9c6,
-    white: 0xFFd3d3d9,
-    brightBlack: 0xFF8e8e94,
+    white: 0xFFd4d4d4,
+    brightBlack: 0xFF8f8f8f,
     brightRed: 0xFFff5c59,
     brightGreen: 0xFF64bd65,
     brightYellow: 0xFFcca539,
     brightBlue: 0xFF6eacff,
-    brightPurple: 0xFFf583c7,
+    brightPurple: 0xFFd5a901,
     brightCyan: 0xFF37b9c6,
     brightWhite: 0xFFffffff,
-    background: 0xFF161617,
-    foreground: 0xFFd3d3d9,
-    cursor: 0xFF6eacff,
-    cursorText: 0xFF161617,
-    selectionForeground: 0xFF161617,
-    selectionBackground: 0xFFd3d3d9,
+    background: 0xFF202020,
+    foreground: 0xFFd4d4d4,
+    cursor: 0xFFfd823d,
+    cursorText: 0xFF202020,
+    selectionForeground: 0xFF202020,
+    selectionBackground: 0xFFd4d4d4,
   );
 
-  /// ## Knurl Cobalt Light
+  /// ## Knurl Brass Light
   ///
-  /// <img src="https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/screenshots/knurl-cobalt-light.png" width="400" />
-  static const ITerm2ColorScheme knurlCobaltLight = ITerm2ColorScheme(
-    name: 'Knurl Cobalt Light',
-    black: 0xFF1d1d1f,
+  /// <img src="https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/screenshots/knurl-brass-light.png" width="400" />
+  static const ITerm2ColorScheme knurlBrassLight = ITerm2ColorScheme(
+    name: 'Knurl Brass Light',
+    black: 0xFF272727,
     red: 0xFFcd1526,
     green: 0xFF15761f,
     yellow: 0xFF8c6c00,
     blue: 0xFF0063c9,
-    purple: 0xFFb5488c,
+    purple: 0xFF825901,
     cyan: 0xFF007d87,
-    white: 0xFF636368,
-    brightBlack: 0xFF6e6e73,
+    white: 0xFF636363,
+    brightBlack: 0xFF6f6f6f,
     brightRed: 0xFFcd1526,
     brightGreen: 0xFF15761f,
     brightYellow: 0xFF8c6c00,
     brightBlue: 0xFF0063c9,
-    brightPurple: 0xFFb5488c,
+    brightPurple: 0xFF825901,
     brightCyan: 0xFF007d87,
-    brightWhite: 0xFF747479,
+    brightWhite: 0xFF747474,
     background: 0xFFffffff,
-    foreground: 0xFF323235,
-    cursor: 0xFF0063c9,
+    foreground: 0xFF3d3d3d,
+    cursor: 0xFFca5801,
     cursorText: 0xFFffffff,
     selectionForeground: 0xFFffffff,
-    selectionBackground: 0xFF323235,
+    selectionBackground: 0xFF3d3d3d,
   );
 
-  /// ## Knurl Copper Dark
+  /// ## Knurl Enamel Dark
   ///
-  /// <img src="https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/screenshots/knurl-copper-dark.png" width="400" />
-  static const ITerm2ColorScheme knurlCopperDark = ITerm2ColorScheme(
-    name: 'Knurl Copper Dark',
-    black: 0xFF525256,
+  /// <img src="https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/screenshots/knurl-enamel-dark.png" width="400" />
+  static const ITerm2ColorScheme knurlEnamelDark = ITerm2ColorScheme(
+    name: 'Knurl Enamel Dark',
+    black: 0xFF5b5b5b,
     red: 0xFFff5c59,
     green: 0xFF64bd65,
     yellow: 0xFFcca539,
     blue: 0xFF6eacff,
-    purple: 0xFFf583c7,
+    purple: 0xFF8aadfe,
     cyan: 0xFF37b9c6,
-    white: 0xFFd3d3d9,
-    brightBlack: 0xFF8e8e94,
+    white: 0xFFd4d4d4,
+    brightBlack: 0xFF8f8f8f,
     brightRed: 0xFFff5c59,
     brightGreen: 0xFF64bd65,
     brightYellow: 0xFFcca539,
     brightBlue: 0xFF6eacff,
-    brightPurple: 0xFFf583c7,
+    brightPurple: 0xFF8aadfe,
     brightCyan: 0xFF37b9c6,
     brightWhite: 0xFFffffff,
-    background: 0xFF161617,
-    foreground: 0xFFd3d3d9,
-    cursor: 0xFFfa8c52,
-    cursorText: 0xFF161617,
-    selectionForeground: 0xFF161617,
-    selectionBackground: 0xFFd3d3d9,
+    background: 0xFF202020,
+    foreground: 0xFFd4d4d4,
+    cursor: 0xFFfb803b,
+    cursorText: 0xFF202020,
+    selectionForeground: 0xFF202020,
+    selectionBackground: 0xFFd4d4d4,
   );
 
-  /// ## Knurl Copper Light
+  /// ## Knurl Enamel Light
   ///
-  /// <img src="https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/screenshots/knurl-copper-light.png" width="400" />
-  static const ITerm2ColorScheme knurlCopperLight = ITerm2ColorScheme(
-    name: 'Knurl Copper Light',
-    black: 0xFF1d1d1f,
+  /// <img src="https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/screenshots/knurl-enamel-light.png" width="400" />
+  static const ITerm2ColorScheme knurlEnamelLight = ITerm2ColorScheme(
+    name: 'Knurl Enamel Light',
+    black: 0xFF272727,
     red: 0xFFcd1526,
     green: 0xFF15761f,
     yellow: 0xFF8c6c00,
     blue: 0xFF0063c9,
-    purple: 0xFFb5488c,
+    purple: 0xFF294ecd,
     cyan: 0xFF007d87,
-    white: 0xFF636368,
-    brightBlack: 0xFF6e6e73,
+    white: 0xFF636363,
+    brightBlack: 0xFF6f6f6f,
     brightRed: 0xFFcd1526,
     brightGreen: 0xFF15761f,
     brightYellow: 0xFF8c6c00,
     brightBlue: 0xFF0063c9,
-    brightPurple: 0xFFb5488c,
+    brightPurple: 0xFF294ecd,
     brightCyan: 0xFF007d87,
-    brightWhite: 0xFF747479,
+    brightWhite: 0xFF747474,
     background: 0xFFffffff,
-    foreground: 0xFF323235,
-    cursor: 0xFFaa4900,
+    foreground: 0xFF3d3d3d,
+    cursor: 0xFFce5900,
     cursorText: 0xFFffffff,
     selectionForeground: 0xFFffffff,
-    selectionBackground: 0xFF323235,
+    selectionBackground: 0xFF3d3d3d,
   );
 
-  /// ## Knurl Garnet Dark
+  /// ## Knurl Patina Dark
   ///
-  /// <img src="https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/screenshots/knurl-garnet-dark.png" width="400" />
-  static const ITerm2ColorScheme knurlGarnetDark = ITerm2ColorScheme(
-    name: 'Knurl Garnet Dark',
-    black: 0xFF525256,
+  /// <img src="https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/screenshots/knurl-patina-dark.png" width="400" />
+  static const ITerm2ColorScheme knurlPatinaDark = ITerm2ColorScheme(
+    name: 'Knurl Patina Dark',
+    black: 0xFF5b5b5b,
     red: 0xFFff5c59,
     green: 0xFF64bd65,
     yellow: 0xFFcca539,
     blue: 0xFF6eacff,
-    purple: 0xFFf583c7,
+    purple: 0xFF5cc678,
     cyan: 0xFF37b9c6,
-    white: 0xFFd3d3d9,
-    brightBlack: 0xFF8e8e94,
+    white: 0xFFd4d4d4,
+    brightBlack: 0xFF8f8f8f,
     brightRed: 0xFFff5c59,
     brightGreen: 0xFF64bd65,
     brightYellow: 0xFFcca539,
     brightBlue: 0xFF6eacff,
-    brightPurple: 0xFFf583c7,
+    brightPurple: 0xFF5cc678,
     brightCyan: 0xFF37b9c6,
     brightWhite: 0xFFffffff,
-    background: 0xFF161617,
-    foreground: 0xFFd3d3d9,
-    cursor: 0xFFff8393,
-    cursorText: 0xFF161617,
-    selectionForeground: 0xFF161617,
-    selectionBackground: 0xFFd3d3d9,
+    background: 0xFF202020,
+    foreground: 0xFFd4d4d4,
+    cursor: 0xFFfe833e,
+    cursorText: 0xFF202020,
+    selectionForeground: 0xFF202020,
+    selectionBackground: 0xFFd4d4d4,
   );
 
-  /// ## Knurl Garnet Light
+  /// ## Knurl Patina Light
   ///
-  /// <img src="https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/screenshots/knurl-garnet-light.png" width="400" />
-  static const ITerm2ColorScheme knurlGarnetLight = ITerm2ColorScheme(
-    name: 'Knurl Garnet Light',
-    black: 0xFF1d1d1f,
+  /// <img src="https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/screenshots/knurl-patina-light.png" width="400" />
+  static const ITerm2ColorScheme knurlPatinaLight = ITerm2ColorScheme(
+    name: 'Knurl Patina Light',
+    black: 0xFF272727,
     red: 0xFFcd1526,
     green: 0xFF15761f,
     yellow: 0xFF8c6c00,
     blue: 0xFF0063c9,
-    purple: 0xFFb5488c,
+    purple: 0xFF006a2e,
     cyan: 0xFF007d87,
-    white: 0xFF636368,
-    brightBlack: 0xFF6e6e73,
+    white: 0xFF636363,
+    brightBlack: 0xFF6f6f6f,
     brightRed: 0xFFcd1526,
     brightGreen: 0xFF15761f,
     brightYellow: 0xFF8c6c00,
     brightBlue: 0xFF0063c9,
-    brightPurple: 0xFFb5488c,
+    brightPurple: 0xFF006a2e,
     brightCyan: 0xFF007d87,
-    brightWhite: 0xFF747479,
+    brightWhite: 0xFF747474,
     background: 0xFFffffff,
-    foreground: 0xFF323235,
-    cursor: 0xFFc4204b,
+    foreground: 0xFF3d3d3d,
+    cursor: 0xFFcb5802,
     cursorText: 0xFFffffff,
     selectionForeground: 0xFFffffff,
-    selectionBackground: 0xFF323235,
+    selectionBackground: 0xFF3d3d3d,
   );
 
-  /// ## Knurl Malachite Dark
+  /// ## Knurl Poster Dark
   ///
-  /// <img src="https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/screenshots/knurl-malachite-dark.png" width="400" />
-  static const ITerm2ColorScheme knurlMalachiteDark = ITerm2ColorScheme(
-    name: 'Knurl Malachite Dark',
-    black: 0xFF525256,
+  /// <img src="https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/screenshots/knurl-poster-dark.png" width="400" />
+  static const ITerm2ColorScheme knurlPosterDark = ITerm2ColorScheme(
+    name: 'Knurl Poster Dark',
+    black: 0xFF5b5b5b,
     red: 0xFFff5c59,
     green: 0xFF64bd65,
     yellow: 0xFFcca539,
     blue: 0xFF6eacff,
-    purple: 0xFFf583c7,
+    purple: 0xFFff8f79,
     cyan: 0xFF37b9c6,
-    white: 0xFFd3d3d9,
-    brightBlack: 0xFF8e8e94,
+    white: 0xFFd4d4d4,
+    brightBlack: 0xFF8f8f8f,
     brightRed: 0xFFff5c59,
     brightGreen: 0xFF64bd65,
     brightYellow: 0xFFcca539,
     brightBlue: 0xFF6eacff,
-    brightPurple: 0xFFf583c7,
+    brightPurple: 0xFFff8f79,
     brightCyan: 0xFF37b9c6,
     brightWhite: 0xFFffffff,
-    background: 0xFF161617,
-    foreground: 0xFFd3d3d9,
-    cursor: 0xFF64bd65,
-    cursorText: 0xFF161617,
-    selectionForeground: 0xFF161617,
-    selectionBackground: 0xFFd3d3d9,
+    background: 0xFF202020,
+    foreground: 0xFFd4d4d4,
+    cursor: 0xFFfb803b,
+    cursorText: 0xFF202020,
+    selectionForeground: 0xFF202020,
+    selectionBackground: 0xFFd4d4d4,
   );
 
-  /// ## Knurl Malachite Light
+  /// ## Knurl Poster Light
   ///
-  /// <img src="https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/screenshots/knurl-malachite-light.png" width="400" />
-  static const ITerm2ColorScheme knurlMalachiteLight = ITerm2ColorScheme(
-    name: 'Knurl Malachite Light',
-    black: 0xFF1d1d1f,
+  /// <img src="https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/screenshots/knurl-poster-light.png" width="400" />
+  static const ITerm2ColorScheme knurlPosterLight = ITerm2ColorScheme(
+    name: 'Knurl Poster Light',
+    black: 0xFF272727,
     red: 0xFFcd1526,
     green: 0xFF15761f,
     yellow: 0xFF8c6c00,
     blue: 0xFF0063c9,
-    purple: 0xFFb5488c,
+    purple: 0xFF9d1c00,
     cyan: 0xFF007d87,
-    white: 0xFF636368,
-    brightBlack: 0xFF6e6e73,
+    white: 0xFF636363,
+    brightBlack: 0xFF6f6f6f,
     brightRed: 0xFFcd1526,
     brightGreen: 0xFF15761f,
     brightYellow: 0xFF8c6c00,
     brightBlue: 0xFF0063c9,
-    brightPurple: 0xFFb5488c,
+    brightPurple: 0xFF9d1c00,
     brightCyan: 0xFF007d87,
-    brightWhite: 0xFF747479,
+    brightWhite: 0xFF747474,
     background: 0xFFffffff,
-    foreground: 0xFF323235,
-    cursor: 0xFF15761f,
+    foreground: 0xFF3d3d3d,
+    cursor: 0xFFd05a00,
     cursorText: 0xFFffffff,
     selectionForeground: 0xFFffffff,
-    selectionBackground: 0xFF323235,
+    selectionBackground: 0xFF3d3d3d,
   );
 
   /// ## Kolorit
@@ -22888,6 +22888,35 @@ class ITerm2ColorSchemes {
     selectionBackground: 0xFFececf0,
   );
 
+  /// ## NOTT Rökkr
+  ///
+  /// <img src="https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/screenshots/nott-rokkr.png" width="400" />
+  static const ITerm2ColorScheme nottRokkr = ITerm2ColorScheme(
+    name: 'NOTT Rökkr',
+    black: 0xFF363636,
+    red: 0xFFfd7d55,
+    green: 0xFF71e5ac,
+    yellow: 0xFFf6d768,
+    blue: 0xFF99c1fd,
+    purple: 0xFFfd86a6,
+    cyan: 0xFF61eded,
+    white: 0xFFeeeeee,
+    brightBlack: 0xFF8f9cae,
+    brightRed: 0xFFfd9c7e,
+    brightGreen: 0xFF7df9bc,
+    brightYellow: 0xFFfeeba7,
+    brightBlue: 0xFFb6d3fe,
+    brightPurple: 0xFFfda5ba,
+    brightCyan: 0xFF7dfefe,
+    brightWhite: 0xFFffffff,
+    background: 0xFF242424,
+    foreground: 0xFFeeeeee,
+    cursor: 0xFFf43f5e,
+    cursorText: 0xFF242424,
+    selectionForeground: 0xFF242424,
+    selectionBackground: 0xFFeeeeee,
+  );
+
   /// ## Novel
   ///
   /// <img src="https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/screenshots/novel.png" width="400" />
@@ -23816,6 +23845,35 @@ class ITerm2ColorSchemes {
     selectionBackground: 0xFF3f3934,
   );
 
+  /// ## OneDark Pro
+  ///
+  /// <img src="https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/screenshots/onedark-pro.png" width="400" />
+  static const ITerm2ColorScheme onedarkPro = ITerm2ColorScheme(
+    name: 'OneDark Pro',
+    black: 0xFF3f4451,
+    red: 0xFFe05561,
+    green: 0xFF8cc265,
+    yellow: 0xFFd18f52,
+    blue: 0xFF4aa5f0,
+    purple: 0xFFc162de,
+    cyan: 0xFF42b3c2,
+    white: 0xFFd7dae0,
+    brightBlack: 0xFF4f5666,
+    brightRed: 0xFFff616e,
+    brightGreen: 0xFFa5e075,
+    brightYellow: 0xFFf0a45d,
+    brightBlue: 0xFF4dc4ff,
+    brightPurple: 0xFFde73ff,
+    brightCyan: 0xFF4cd1e0,
+    brightWhite: 0xFFe6e6e6,
+    background: 0xFF282c34,
+    foreground: 0xFFabb2bf,
+    cursor: 0xFF528bff,
+    cursorText: 0xFFdae6ff,
+    selectionForeground: 0xFF282c34,
+    selectionBackground: 0xFFabb2bf,
+  );
+
   /// ## One Dark Two
   ///
   /// <img src="https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/screenshots/one-dark-two.png" width="400" />
@@ -24278,6 +24336,35 @@ class ITerm2ColorSchemes {
     cursorText: 0xFFffffff,
     selectionForeground: 0xFF0e1729,
     selectionBackground: 0xFFced2d6,
+  );
+
+  /// ## Overprint Night
+  ///
+  /// <img src="https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/screenshots/overprint-night.png" width="400" />
+  static const ITerm2ColorScheme overprintNight = ITerm2ColorScheme(
+    name: 'Overprint Night',
+    black: 0xFF5c5467,
+    red: 0xFFffa4b2,
+    green: 0xFF9ece6a,
+    yellow: 0xFFe0af68,
+    blue: 0xFF7aa2f7,
+    purple: 0xFFbb9af7,
+    cyan: 0xFF85cdc7,
+    white: 0xFFdfdae3,
+    brightBlack: 0xFF897e94,
+    brightRed: 0xFFfcb9c5,
+    brightGreen: 0xFFb6d891,
+    brightYellow: 0xFFe6c18f,
+    brightBlue: 0xFF9cb8f6,
+    brightPurple: 0xFFdfbbfb,
+    brightCyan: 0xFFa4d7d4,
+    brightWhite: 0xFFf4f0f5,
+    background: 0xFF100d16,
+    foreground: 0xFFf4f0f5,
+    cursor: 0xFFd3a4ff,
+    cursorText: 0xFF1a0c26,
+    selectionForeground: 0xFF100d16,
+    selectionBackground: 0xFFf4f0f5,
   );
 
   /// ## Owl
@@ -25932,6 +26019,64 @@ class ITerm2ColorSchemes {
     cursorText: 0xFFffffff,
     selectionForeground: 0xFFffffff,
     selectionBackground: 0xFF070707,
+  );
+
+  /// ## Pigment Ink
+  ///
+  /// <img src="https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/screenshots/pigment-ink.png" width="400" />
+  static const ITerm2ColorScheme pigmentInk = ITerm2ColorScheme(
+    name: 'Pigment Ink',
+    black: 0xFF3a362f,
+    red: 0xFFda6653,
+    green: 0xFF73915f,
+    yellow: 0xFFbc8a2c,
+    blue: 0xFF7488bd,
+    purple: 0xFFad7d6a,
+    cyan: 0xFF748d8e,
+    white: 0xFFece7da,
+    brightBlack: 0xFF8f887c,
+    brightRed: 0xFFda6653,
+    brightGreen: 0xFF73915f,
+    brightYellow: 0xFFbc8a2c,
+    brightBlue: 0xFF7488bd,
+    brightPurple: 0xFFad7d6a,
+    brightCyan: 0xFF748d8e,
+    brightWhite: 0xFFece7da,
+    background: 0xFF231a11,
+    foreground: 0xFFece7da,
+    cursor: 0xFFda6653,
+    cursorText: 0xFF231a11,
+    selectionForeground: 0xFF231a11,
+    selectionBackground: 0xFFece7da,
+  );
+
+  /// ## Pigment Paper
+  ///
+  /// <img src="https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/screenshots/pigment-paper.png" width="400" />
+  static const ITerm2ColorScheme pigmentPaper = ITerm2ColorScheme(
+    name: 'Pigment Paper',
+    black: 0xFF26221b,
+    red: 0xFFb93c27,
+    green: 0xFF586f49,
+    yellow: 0xFF82601e,
+    blue: 0xFF34446e,
+    purple: 0xFF5e4034,
+    cyan: 0xFF465a5c,
+    white: 0xFF6c675d,
+    brightBlack: 0xFF6c675d,
+    brightRed: 0xFFb93c27,
+    brightGreen: 0xFF586f49,
+    brightYellow: 0xFF82601e,
+    brightBlue: 0xFF34446e,
+    brightPurple: 0xFF5e4034,
+    brightCyan: 0xFF465a5c,
+    brightWhite: 0xFF26221b,
+    background: 0xFFf5f1e6,
+    foreground: 0xFF26221b,
+    cursor: 0xFFb93c27,
+    cursorText: 0xFFf5f1e6,
+    selectionForeground: 0xFFf5f1e6,
+    selectionBackground: 0xFF26221b,
   );
 
   /// ## Pilgrim Hat
@@ -29587,6 +29732,64 @@ class ITerm2ColorSchemes {
     cursor: 0xFFfcfcfa,
     cursorText: 0xFF000000,
     selectionForeground: 0xFF262427,
+    selectionBackground: 0xFFfcfcfa,
+  );
+
+  /// ## 0x96f Darker
+  ///
+  /// <img src="https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/screenshots/0x96f-darker.png" width="400" />
+  static const ITerm2ColorScheme scheme0x96fDarker = ITerm2ColorScheme(
+    name: '0x96f Darker',
+    black: 0xFF1e1c1f,
+    red: 0xFFff7272,
+    green: 0xFFbcdf59,
+    yellow: 0xFFffca58,
+    blue: 0xFF49cae4,
+    purple: 0xFFa093e2,
+    cyan: 0xFFaee8f4,
+    white: 0xFFfcfcfa,
+    brightBlack: 0xFF545452,
+    brightRed: 0xFFff8787,
+    brightGreen: 0xFFc6e472,
+    brightYellow: 0xFFffd271,
+    brightBlue: 0xFF64d2e8,
+    brightPurple: 0xFFaea3e6,
+    brightCyan: 0xFFbaebf6,
+    brightWhite: 0xFFfcfcfa,
+    background: 0xFF1e1c1f,
+    foreground: 0xFFfcfcfa,
+    cursor: 0xFFfcfcfa,
+    cursorText: 0xFF000000,
+    selectionForeground: 0xFF1e1c1f,
+    selectionBackground: 0xFFfcfcfa,
+  );
+
+  /// ## 0x96f Lighter
+  ///
+  /// <img src="https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/screenshots/0x96f-lighter.png" width="400" />
+  static const ITerm2ColorScheme scheme0x96fLighter = ITerm2ColorScheme(
+    name: '0x96f Lighter',
+    black: 0xFF2e2c2f,
+    red: 0xFFff7272,
+    green: 0xFFbcdf59,
+    yellow: 0xFFffca58,
+    blue: 0xFF49cae4,
+    purple: 0xFFa093e2,
+    cyan: 0xFFaee8f4,
+    white: 0xFFfcfcfa,
+    brightBlack: 0xFF545452,
+    brightRed: 0xFFff8787,
+    brightGreen: 0xFFc6e472,
+    brightYellow: 0xFFffd271,
+    brightBlue: 0xFF64d2e8,
+    brightPurple: 0xFFaea3e6,
+    brightCyan: 0xFFbaebf6,
+    brightWhite: 0xFFfcfcfa,
+    background: 0xFF2e2c2f,
+    foreground: 0xFFfcfcfa,
+    cursor: 0xFFfcfcfa,
+    cursorText: 0xFF000000,
+    selectionForeground: 0xFF2e2c2f,
     selectionBackground: 0xFFfcfcfa,
   );
 
